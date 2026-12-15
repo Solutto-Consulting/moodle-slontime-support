@@ -6,7 +6,7 @@ On-Time Training tracks course completion by deadline, awards points based on th
 
 ## Install and check your first campaign
 
-Version 1.0.0 (build `2026121502`) was tested on Moodle LMS 4.5.15 and 5.3 with PHP 8.3.35, MariaDB 11.4.10 and Boost.
+Production support for version 1.0.0 (build `2026121502`) covers the tested matrix of Moodle LMS 4.5.15 and 5.3 with PHP 8.3.35, MariaDB 11.4.10 and Boost.
 
 1. Back up the Moodle code, database and Moodledata together. Enable completion tracking, confirm which criteria mark each course complete and check that Moodle cron is running.
 2. In **Site administration → Plugins → Install plugins**, install `local_slontime.zip` and complete the Moodle upgrade. The local plugin works on its own.
@@ -26,7 +26,7 @@ On-Time Training registra qué cursos se completan en plazo, asigna puntos segú
 
 ### Instala el plugin y comprueba tu primera campaña
 
-La versión 1.0.0 (build `2026121502`) se probó en Moodle LMS 4.5.15 y 5.3 con PHP 8.3.35, MariaDB 11.4.10 y Boost.
+El soporte de producción para la versión 1.0.0 (build `2026121502`) cubre la matriz probada de Moodle LMS 4.5.15 y 5.3 con PHP 8.3.35, MariaDB 11.4.10 y Boost.
 
 1. Respalda en el mismo punto el código de Moodle, la base de datos y Moodledata. Activa el seguimiento de finalización, revisa los criterios de cada curso y comprueba que el cron esté operativo.
 2. En **Administración del sitio → Extensiones → Instalar extensiones**, instala `local_slontime.zip` y completa la actualización de Moodle. El plugin local funciona por sí solo.
