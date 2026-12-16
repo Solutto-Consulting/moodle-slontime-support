@@ -4,7 +4,7 @@
 
 **Seller.** Your purchase through Moodle Marketplace is from Solutto Consulting LLC. Contact info@soluttoconsulting.com for questions about your order, billing or delivery. Our mailing address is 7901 4th St N, STE 300, St. Petersburg, FL 33702, United States. [Solutto privacy notice](https://soluttoconsulting.com/en/privacy-notice/)
 
-**Annual plan.** The price is USD 299 per year for one production Moodle site, before applicable taxes. The plan includes the main plugin (`local_slontime`), the optional block (`block_slontime`), guides in English and Spanish, video tutorials and the On-Time Training updates that Solutto publishes during your paid period. The annual charge covers the commercial package and access to its updates for that site.
+**Annual plan.** The price is USD 119.60 per year for one production Moodle site, before applicable taxes. The plan includes the main plugin (`local_slontime`), the optional block (`block_slontime`), guides in English and Spanish, video tutorials and the On-Time Training updates that Solutto publishes during your paid period. The annual charge covers the commercial package and access to its updates for that site.
 
 **Delivery and use.** Solutto supplies the package after payment is confirmed. If an installer or guide is missing from your order, email us with the product name, the email used to buy it and the order number if available. Your Moodle administrator installs and configures the product with the guides and videos. Report defects by email or through the public issue tracker using fictional or anonymised examples. [Installation and defect reporting](README.md)
 
@@ -18,7 +18,7 @@
 
 **Vendedor.** Al comprar a través de Moodle Marketplace, contratas con Solutto Consulting LLC. Para consultas sobre pedidos, cobro o entrega, escribe a info@soluttoconsulting.com. Nuestra dirección postal es 7901 4th St N, STE 300, St. Petersburg, FL 33702, Estados Unidos. [Aviso de privacidad de Solutto](https://soluttoconsulting.com/en/privacy-notice/)
 
-**Plan anual.** El precio es de 299 USD al año por sitio Moodle de producción, antes de los impuestos aplicables. El plan incluye el plugin principal (`local_slontime`), el bloque opcional (`block_slontime`), las guías en español e inglés, los tutoriales en vídeo y las actualizaciones de On-Time Training que Solutto publique durante el período abonado. El pago anual cubre el paquete comercial y el acceso a sus actualizaciones para ese sitio.
+**Plan anual.** El precio es de 119,60 USD al año por sitio Moodle de producción, antes de los impuestos aplicables. El plan incluye el plugin principal (`local_slontime`), el bloque opcional (`block_slontime`), las guías en español e inglés, los tutoriales en vídeo y las actualizaciones de On-Time Training que Solutto publique durante el período abonado. El pago anual cubre el paquete comercial y el acceso a sus actualizaciones para ese sitio.
 
 **Entrega y uso.** Solutto entrega el paquete tras confirmar el pago. Si te falta un instalador o una guía del pedido, escríbenos con el nombre del producto, el correo que usaste al comprar y el número de pedido si está disponible. La persona administradora instala y configura el plugin con ayuda de las guías y vídeos del producto. Reporta los fallos por correo o en el registro público de incidencias, con ejemplos ficticios o anonimizados. [Instalación y reporte de fallos](README.md#soporte-en-español)
 
